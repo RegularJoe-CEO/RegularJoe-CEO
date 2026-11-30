@@ -29,7 +29,7 @@ Today I am building deterministic numerical systems across AI inference, quantit
 | Project | What you can inspect |
 |---|---|
 | **[LuxiDemo](https://github.com/RegularJoe-CEO/LuxiDemo)** | The public evidence room for LuxiEdge: evaluation binaries, checksums, receipts, benchmark methodology, raw run artifacts, and scoped claims. |
-| **[Qwen2-7B inference results](https://github.com/RegularJoe-CEO/LuxiDemo/blob/main/BENCHMARKS.md)** | Batch-invariant inference on an NVIDIA H100, with matched comparisons against vLLM and SGLang, plus energy and correctness evidence. |
+| **[Qwen2-7B inference results](https://github.com/RegularJoe-CEO/LuxiDemo/blob/main/BENCHMARKS.md)** | Batch-invariant inference on an NVIDIA H100, with matched comparisons against vLLM and SGLang, plus determinism and correctness evidence. |
 | **[Art of Fugue](https://github.com/RegularJoe-CEO/Art-of-Fugue)** | A small cross-platform demonstration of floating-point drift—and the deterministic alternative. Start here for the problem in its simplest form. |
 | **[Deterministic PairHMM](https://github.com/RegularJoe-CEO/Deterministic-PairHMM)** | A methods note, DOI, evaluation binary, and recorded CPU/GPU evidence for configuration-stable score reduction. |
 | **[Attention V2 Benchmarks](https://github.com/RegularJoe-CEO/attention-v2-benchmarks)** | Frozen H100/H200 artifacts and a public verifier. It includes the cases where the experimental approach wins and where Flash wins decisively. |
@@ -39,7 +39,7 @@ Today I am building deterministic numerical systems across AI inference, quantit
 - **Deterministic LLM inference** — the same prompt produces bit-identical tested results across batch sizes and repeated runs, without accepting the usual deterministic-mode performance penalty.
 - **Deterministic numerical computing** — portable execution policies, canonical reductions, exact output receipts, and evidence that travels with the result.
 - **Quantitative and risk workloads** — reproducible books, scenarios, statistics, and risk-state computation.
-- **GPU efficiency** — less data movement, fewer unnecessary trips through memory, fused work, and honest energy measurement.
+- **GPU speed** — less data movement, fewer unnecessary trips through memory, and fused work, measured against the tools people already use.
 - **Scientific computing** — reproducible reductions and numerical behavior in genomics, orbital mechanics, and related workloads.
 
 ## Open-source contribution
